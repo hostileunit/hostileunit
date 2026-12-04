@@ -11,7 +11,7 @@
       <p>
         he / him<br>
         <br>
-        status: online<br>
+        cuddles?: yes!<br>
         <br>
         <a href="https://colormytree.me/2026/01M918HAK3THYX3H2FT6KME55S">tree!</a> /
         <a href="https://discord.com/users/1101274283289882767">discord!</a>
