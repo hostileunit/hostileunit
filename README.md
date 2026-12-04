@@ -42,7 +42,7 @@
 <br>
 
 <p align="center">
-  <img src="images/makarov2.jpg" width="400">
+  <img src="images/makarov2,jpg" width="400">
 </p>
 
 <p align="center">
