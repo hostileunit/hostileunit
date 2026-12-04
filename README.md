@@ -4,7 +4,7 @@
     <td width="40%" align="center" valign="middle">
       <img src="image/makarov1.jpg" width="180">
       <br>
-      <sub>♡ 6,176</sub>
+      <sub>♡ makarov</sub>
     </td>
     <td width="60%" valign="middle">
       <h3>♡ ABOUT ME</h3>
