@@ -1,35 +1,21 @@
-# hostileunit
 
 <table>
   <tr>
-    <td width="38%" align="center">
-      <img src="image/makarov1.jpg" width="170">
-      <br><br>
-      <sub>♡ welcome</sub>
+    <td width="40%" align="center" valign="middle">
+      <img src="image/makarov1.jpg" width="180">
+      <br>
+      <sub>♡ 6,176</sub>
     </td>
-
-    <td width="62%">
-      <h3>✦ ABOUT</h3>
-
+    <td width="60%" valign="middle">
+      <h3>♡ ABOUT ME</h3>
       <p>
-        <b>pronouns</b> — he / him<br>
-        <b>status</b> — online
+        he / him<br>
+        <br>
+        status: online<br>
+        <br>
+        <a href="YOUR_LINK">tree</a> /
+        <a href="YOUR_LINK">pinterest</a>
       </p>
-
-      <br>
-
-      <h3>✦ LINKS</h3>
-
-      <p>
-        <a href="https://colormytree.me/2026/01M918HAK3THYX3H2FT6KME55S">tree</a> /
-        <a href="https://discord.com/users/1101274283289882767">discord</a> /
-        <a href="https://www.tiktok.com/@makarovsdove?is_from_webapp=1&sender_device=pc">tiktok</a>
-      </p>
-
-      <br>
-      <sub>━━━━━━━━━━━━━━━━</sub>
-      <br>
-      <sub>✧ thanks for reading</sub>
     </td>
   </tr>
 </table>
@@ -37,9 +23,5 @@
 <br>
 
 <p align="center">
-  <img src="image/makarov2.jpg" width="400">
-</p>
-
-<p align="center">
-  <sub>♡ ───────────────── ♡</sub>
+  <img src="image/makarov2.jpg" width="450">
 </p>
