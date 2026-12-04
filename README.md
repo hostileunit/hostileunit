@@ -21,9 +21,9 @@
       <h3>✦ LINKS</h3>
 
       <p>
-        <a href="">tree</a> /
-        <a href="YOUR_DISCORD_LINK">discord</a> /
-        <a href="YOUR_TIKTOK_LINK">tiktok</a>
+        <a href="https://colormytree.me/2026/01M918HAK3THYX3H2FT6KME55S">tree</a> /
+        <a href="https://discord.com/users/1101274283289882767">discord</a> /
+        <a href="https://www.tiktok.com/@makarovsdove?is_from_webapp=1&sender_device=pc">tiktok</a>
       </p>
 
       <br>
